@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Ilocos Sur - Home</title>
+    <meta name="description" content="Explore the beautiful heritage sites, authentic cuisine, and rich cultural traditions of Ilocos Sur, Northern Philippines">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <h1 class="logo">Discover Ilocos Sur</h1>
+                <nav class="navbar">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Explore the Beauty of
+                <span class="hero-highlight">Ilocos Sur</span>
+            </h1>
+            <p class="hero-description">
+                Discover historic heritage sites, taste authentic local cuisine, 
+                and experience the rich cultural traditions of Northern Philippines
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Explore Tourist Spots</button>
+                <button class="btn btn-outline">Shop Local Products</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Tourist Spots -->
+    <section id="tourist-spots" class="section">
+        <div class="container">
+            <h2 class="section-title">Tourist Spots & Adventures</h2>
+            
+            <!-- Vigan Heritage Village -->
+            <div class="tourist-spot">
+                <div class="spot-image">
+                    <img src="Assetss/vigan.jpg" alt="Vigan Heritage Village cobblestone streets">
+                </div>
+                <div class="spot-content">
+                    <h3 class="spot-name">Vigan Heritage Village</h3>
+                    <p class="spot-description">
+                        Step back in time as you walk through the cobblestone streets of Vigan, a UNESCO World Heritage Site. 
+                        The preserved Spanish colonial architecture tells stories of centuries past with its ancestral houses and historic churches. 
+                        Experience authentic Filipino-Spanish culture in this living museum where horse-drawn kalesas still roam the streets.
+                    </p>
+                    <div class="hashtags">
+                        <span class="hashtag">#ViganHeritage</span>
+                        <span class="hashtag">#UNESCOWorldHeritage</span>
+                        <span class="hashtag">#ColonialArchitecture</span>
+                        <span class="hashtag">#CulturalHeritage</span>
+                        <span class="hashtag">#HistoricVigan</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cape Bojeador Lighthouse -->
+            <div class="tourist-spot reverse">
+                <div class="spot-image">
+                    <img src="Assetss/lighthouse.jpg" alt="Cape Bojeador Lighthouse on dramatic cliffs">
+                </div>
+                <div class="spot-content">
+                    <h3 class="spot-name">Cape Bojeador Lighthouse</h3>
+                    <p class="spot-description">
+                        Stand atop the dramatic cliffs of Burgos and witness breathtaking panoramic views of the South China Sea. 
+                        This historic Spanish colonial lighthouse has been guiding ships since 1892 and offers spectacular sunset views. 
+                        The windswept landscape and crashing waves below create an unforgettable experience for adventurous travelers.
+                    </p>
+                    <div class="hashtags">
+                        <span class="hashtag">#CapeBojeador</span>
+                        <span class="hashtag">#LighthouseViews</span>
+                        <span class="hashtag">#SunsetSpot</span>
+                        <span class="hashtag">#CoastalAdventure</span>
+                        <span class="hashtag">#HistoricLandmark</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bantay Bell Tower -->
+            <div class="tourist-spot">
+                <div class="spot-image">
+                    <img src="Assetss/belltower.jpg" alt="Historic Bantay Bell Tower surrounded by lush greenery">
+                </div>
+                <div class="spot-content">
+                    <h3 class="spot-name">Bantay Bell Tower</h3>
+                    <p class="spot-description">
+                        Climb the historic Bantay Bell Tower for stunning 360-degree views of the Ilocos Sur countryside and Vigan City. 
+                        Built during Spanish colonial times as a watchtower, this iconic landmark offers incredible photo opportunities and panoramic vistas. 
+                        The surrounding lush greenery and traditional Filipino architecture make it a perfect spot for cultural exploration and photography.
+                    </p>
+                    <div class="hashtags">
+                        <span class="hashtag">#BantayTower</span>
+                        <span class="hashtag">#PanoramicViews</span>
+                        <span class="hashtag">#HistoricWatchtower</span>
+                        <span class="hashtag">#CulturalLandmark</span>
+                        <span class="hashtag">#PhotographySpot</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Local Products -->
+    <section id="local-products" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Local Products</h2>
+            <div class="products-grid">
+                <!-- Product Cards -->
+                <div class="product-card">
+                    <img src="Assetss/bagnett.JPG" alt="Crispy Bagnet - Traditional Ilocano fried pork belly">
+                    <div class="product-info">
+                        <h3 class="product-name">Crispy Bagnet</h3>
+                        <p class="product-description">Traditional Ilocano crispy fried pork belly, perfectly seasoned and cooked to golden perfection</p>
+                        <div class="product-price">₱450.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('bagnet', 'Crispy Bagnet', 450, 'Assetss/bagnett.JPG')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('bagnet')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-bagnet" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/longgansa.jpg" alt="Vigan Longganisa - Garlicky pork sausage">
+                    <div class="product-info">
+                        <h3 class="product-name">Vigan Longganisa</h3>
+                        <p class="product-description">Authentic garlicky pork sausage with a perfect blend of spices, a breakfast favorite</p>
+                        <div class="product-price">₱380.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('longganisa', 'Vigan Longganisa', 380, 'Assetss/longgansa.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('longganisa')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-longganisa" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/empanada.jpg" alt="Vigan Empanada - Traditional orange-colored pastry">
+                    <div class="product-info">
+                        <h3 class="product-name">Vigan Empanada</h3>
+                        <p class="product-description">Iconic orange-colored pastry filled with longganisa, egg, and vegetables, deep-fried to perfection</p>
+                        <div class="product-price">₱85.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('empanada', 'Vigan Empanada', 85, 'Assetss/empanada.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('empanada')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-empanada" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/sukang iloko.jpg" alt="Sukang Iloko - Traditional sugarcane vinegar">
+                    <div class="product-info">
+                        <h3 class="product-name">Sukang Iloko</h3>
+                        <p class="product-description">Premium sugarcane vinegar aged to perfection, essential for authentic Ilocano cuisine</p>
+                        <div class="product-price">₱180.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('sukang', 'Sukang Iloko', 180, 'Assetss/sukang iloko.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('sukang')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-sukang" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/basi wine.jpg" alt="Basi Wine - Traditional Ilocano sugarcane wine">
+                    <div class="product-info">
+                        <h3 class="product-name">Basi Wine</h3>
+                        <p class="product-description">Traditional fermented sugarcane wine with rich history and unique flavor profile</p>
+                        <div class="product-price">₱650.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('basi', 'Basi Wine', 650, 'Assetss/basi wine.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('basi')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-basi" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/handwoven textiles.jpg" alt="Handwoven Textiles - Traditional Ilocano fabric">
+                    <div class="product-info">
+                        <h3 class="product-name">Handwoven Textiles</h3>
+                        <p class="product-description">Authentic handwoven fabrics showcasing traditional Ilocano patterns and craftsmanship</p>
+                        <div class="product-price">₱1,200.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('textile', 'Handwoven Textiles', 1200, 'Assetss/handwoven textiles.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('textile')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-textile" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/wooden cratfs.jpg" alt="Wooden Crafts - Traditional woodwork and furniture">
+                    <div class="product-info">
+                        <h3 class="product-name">Wooden Crafts</h3>
+                        <p class="product-description">Exquisite hand-carved wooden items showcasing traditional Filipino woodworking skills</p>
+                        <div class="product-price">₱850.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('wooden', 'Wooden Crafts', 850, 'Assetss/wooden cratfs.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('wooden')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-wooden" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/pottery.jpg" alt="Traditional Pottery - Handmade ceramic vessels">
+                    <div class="product-info">
+                        <h3 class="product-name">Traditional Pottery</h3>
+                        <p class="product-description">Handcrafted ceramic vessels and decorative items using ancient pottery techniques</p>
+                        <div class="product-price">₱520.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('pottery', 'Traditional Pottery', 520, 'Assetss/pottery.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('pottery')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-pottery" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/sea salt.jpg" alt="Ilocos Sea Salt - Premium coastal salt">
+                    <div class="product-info">
+                        <h3 class="product-name">Ilocos Sea Salt</h3>
+                        <p class="product-description">Premium sea salt harvested from the pristine waters of the Ilocos coast</p>
+                        <div class="product-price">₱120.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('salt', 'Ilocos Sea Salt', 120, 'Assetss/sea salt.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('salt')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-salt" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/peanut brittle.jpg" alt="Peanut Brittle - Sweet crunchy candy">
+                    <div class="product-info">
+                        <h3 class="product-name">Peanut Brittle</h3>
+                        <p class="product-description">Traditional crunchy peanut candy made with local ingredients and time-honored recipes</p>
+                        <div class="product-price">₱250.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('brittle', 'Peanut Brittle', 250, 'Assetss/peanut brittle.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('brittle')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-brittle" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/abel bag.jpg" alt="Abel Bags - Traditional woven bags">
+                    <div class="product-info">
+                        <h3 class="product-name">Abel Bags</h3>
+                        <p class="product-description">Stylish bags made from traditional Abel fabric, combining heritage with modern functionality</p>
+                        <div class="product-price">₱780.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('abel', 'Abel Bags', 780, 'Assetss/abel bag.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('abel')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-abel" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="Assetss/durian candy.jpg" alt="Durian Candy - Sweet tropical candy">
+                    <div class="product-info">
+                        <h3 class="product-name">Durian Candy</h3>
+                        <p class="product-description">Unique tropical candy capturing the distinctive flavor of the king of fruits</p>
+                        <div class="product-price">₱190.00</div>
+                        <div class="product-actions">
+                            <button class="btn btn-cart" onclick="addToCart('durian', 'Durian Candy', 190, 'Assetss/durian candy.jpg')">Add to Cart</button>
+                            <button class="btn btn-remove" onclick="removeFromCart('durian')" style="display:none;">Remove</button>
+                            <span class="cart-quantity" id="quantity-durian" style="display:none;">0 in cart</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Summary -->
+    <div class="cart-summary" id="cart-summary" style="display:none;">
+        <div class="cart-content">
+            <h3>Shopping Cart</h3>
+            <div class="cart-items" id="cart-items"></div>
+            <div class="cart-total">
+                Total: ₱<span id="cart-total">0.00</span>
+            </div>
+            <button class="btn btn-primary" onclick="checkout()">Checkout</button>
+            <button class="btn btn-outline" onclick="toggleCart()">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Discover Ilocos Sur</h3>
+                    <p class="footer-description">
+                        Experience the rich heritage, stunning landscapes, and authentic 
+                        flavors of Ilocos Sur. Your gateway to Northern Philippines' 
+                        cultural treasures.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <nav class="footer-nav">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="contact.html" class="footer-link">Contact Us</a>
+                        <a href="#tourist-spots" class="footer-link">Tourist Spots</a>
+                        <a href="#local-products" class="footer-link">Local Products</a>
+                    </nav>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Visit Ilocos Sur</h4>
+                    <div class="footer-contact">
+                        <p>📍 Candon City, Ilocos Sur</p>
+                        <p>📞 +63 9693641516</p>
+                        <p>✉️ stefanyazur@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Discover Ilocos Sur. All rights reserved. | Promoting sustainable tourism and local heritage.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
